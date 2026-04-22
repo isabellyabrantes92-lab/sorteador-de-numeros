@@ -6,7 +6,6 @@ Sorteie números **sem repetir** entre um intervalo!
 
 ![Status](https://img.shields.io/badge/status-concluído-success?style=for-the-badge&logo=check-circle)
 ![Projeto](https://img.shields.io/badge/projeto-sorteador%20de%20números-blue?style=for-the-badge&logo=dice)
-![Responsive](https://img.shields.io/badge/responsive-sim-green?style=for-the-badge&logo=react)
 
 </div>
 
